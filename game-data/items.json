@@ -1,0 +1,2275 @@
+{
+  "source": "index(3).html",
+  "description": "Equipment templates, consumables, item categories, and rarity rules.",
+  "rarities": [
+    {
+      "name": "일반",
+      "color": "#7a7f8c"
+    },
+    {
+      "name": "레어",
+      "color": "#2f6fbf"
+    },
+    {
+      "name": "희귀",
+      "color": "#8e44ad"
+    }
+  ],
+  "weaponTypes": {
+    "검": {
+      "dmg": "str",
+      "hand": 1,
+      "wt": 3
+    },
+    "창": {
+      "dmg": "str",
+      "hand": 1,
+      "wt": 4
+    },
+    "도끼": {
+      "dmg": "str",
+      "hand": 1,
+      "wt": 4
+    },
+    "둔기": {
+      "dmg": "str",
+      "hand": 1,
+      "wt": 5
+    },
+    "양손검": {
+      "dmg": "str",
+      "hand": 2,
+      "wt": 7
+    },
+    "양손도끼": {
+      "dmg": "str",
+      "hand": 2,
+      "wt": 8
+    },
+    "활": {
+      "dmg": "agi",
+      "hand": 2,
+      "wt": 4
+    },
+    "지팡이": {
+      "dmg": "int",
+      "hand": 2,
+      "wt": 4
+    },
+    "방패": {
+      "dmg": "str",
+      "hand": 1,
+      "wt": 6,
+      "off": true
+    },
+    "오브": {
+      "dmg": "int",
+      "hand": 1,
+      "wt": 1,
+      "off": true
+    }
+  },
+  "weaponMainTypes": [
+    "검",
+    "창",
+    "도끼",
+    "둔기",
+    "양손검",
+    "양손도끼",
+    "활",
+    "지팡이"
+  ],
+  "weaponOffhandTypes": [
+    "방패",
+    "오브"
+  ],
+  "armorTypes": {
+    "판금": {
+      "req": "str",
+      "wt": 6
+    },
+    "가죽": {
+      "req": "agi",
+      "wt": 3
+    },
+    "천": {
+      "req": "int",
+      "wt": 2
+    }
+  },
+  "armorSlots": [
+    {
+      "k": "helm",
+      "n": "투구"
+    },
+    {
+      "k": "armor",
+      "n": "갑옷"
+    },
+    {
+      "k": "glove",
+      "n": "장갑"
+    },
+    {
+      "k": "boot",
+      "n": "신발"
+    }
+  ],
+  "armorNameParts": {
+    "adjectives": [
+      "낡은",
+      "튼튼한",
+      "정교한",
+      "수호의",
+      "고대의",
+      "파괴의",
+      "빛나는"
+    ],
+    "nouns": {
+      "helm": "투구",
+      "armor": "갑옷",
+      "glove": "장갑",
+      "boot": "신발"
+    }
+  },
+  "categoryOrder": {
+    "weapons": [
+      "단검류",
+      "한손검류",
+      "양손검류",
+      "둔기류",
+      "스태프류"
+    ],
+    "armor": [
+      "offhand",
+      "armor",
+      "helm",
+      "glove",
+      "boot"
+    ]
+  },
+  "affixes": [
+    {
+      "k": "atk",
+      "n": "공격력"
+    },
+    {
+      "k": "def",
+      "n": "방어력"
+    },
+    {
+      "k": "hp",
+      "n": "최대HP"
+    },
+    {
+      "k": "str",
+      "n": "힘"
+    },
+    {
+      "k": "agi",
+      "n": "민첩"
+    },
+    {
+      "k": "int",
+      "n": "지능"
+    },
+    {
+      "k": "vit",
+      "n": "체력"
+    },
+    {
+      "k": "crit",
+      "n": "치명타%"
+    },
+    {
+      "k": "critd",
+      "n": "치명피해%"
+    },
+    {
+      "k": "spd",
+      "n": "공속%"
+    },
+    {
+      "k": "mp",
+      "n": "최대MP"
+    }
+  ],
+  "itemCount": 78,
+  "itemTemplates": [
+    {
+      "n": "대거",
+      "cat": "단검류",
+      "slot": "weapon",
+      "off": false,
+      "hand": 1,
+      "dmg": "agi",
+      "spd": 1.6,
+      "rar": 0,
+      "reqs": "agi",
+      "reqv": 5,
+      "opts": [
+        [
+          "atk",
+          5
+        ]
+      ],
+      "hits": 0,
+      "cdr": 0,
+      "wt": 3,
+      "boss": 0,
+      "traits": ""
+    },
+    {
+      "n": "쿠르가",
+      "cat": "단검류",
+      "slot": "weapon",
+      "off": false,
+      "hand": 1,
+      "dmg": "agi",
+      "spd": 1.6,
+      "rar": 1,
+      "reqs": "agi",
+      "reqv": 6,
+      "opts": [
+        [
+          "atk",
+          6
+        ]
+      ],
+      "hits": 2,
+      "cdr": 0,
+      "wt": 3,
+      "boss": 1,
+      "traits": "추가타+2, 소형몬스터데미지X2"
+    },
+    {
+      "n": "낡은단검",
+      "cat": "단검류",
+      "slot": "weapon",
+      "off": false,
+      "hand": 1,
+      "dmg": "agi",
+      "spd": 1.6,
+      "rar": 0,
+      "reqs": "agi",
+      "reqv": 5,
+      "opts": [
+        [
+          "atk",
+          5
+        ],
+        [
+          "hit",
+          -1
+        ]
+      ],
+      "hits": 0,
+      "cdr": 0,
+      "wt": 3,
+      "boss": 0,
+      "traits": "명중-1"
+    },
+    {
+      "n": "실버스태",
+      "cat": "단검류",
+      "slot": "weapon",
+      "off": false,
+      "hand": 1,
+      "dmg": "agi",
+      "spd": 1.6,
+      "rar": 1,
+      "reqs": "agi",
+      "reqv": 7,
+      "opts": [
+        [
+          "atk",
+          9
+        ]
+      ],
+      "hits": 0,
+      "cdr": 0,
+      "wt": 3,
+      "boss": 0,
+      "traits": "언데드데미지X1.3"
+    },
+    {
+      "n": "은장도",
+      "cat": "단검류",
+      "slot": "weapon",
+      "off": false,
+      "hand": 1,
+      "dmg": "agi",
+      "spd": 1.6,
+      "rar": 1,
+      "reqs": "agi",
+      "reqv": 7,
+      "opts": [
+        [
+          "atk",
+          7
+        ],
+        [
+          "hit",
+          2
+        ]
+      ],
+      "hits": 0,
+      "cdr": 0,
+      "wt": 3,
+      "boss": 0,
+      "traits": "언데드데미지X1.7, 명중+2"
+    },
+    {
+      "n": "고블린단검",
+      "cat": "단검류",
+      "slot": "weapon",
+      "off": false,
+      "hand": 1,
+      "dmg": "agi",
+      "spd": 1.6,
+      "rar": 0,
+      "reqs": "agi",
+      "reqv": 5,
+      "opts": [
+        [
+          "atk",
+          4
+        ],
+        [
+          "hit",
+          -1
+        ]
+      ],
+      "hits": -1,
+      "cdr": 0,
+      "wt": 3,
+      "boss": 0,
+      "traits": "추가타-1, 명중-1"
+    },
+    {
+      "n": "키케라의단검",
+      "cat": "단검류",
+      "slot": "weapon",
+      "off": false,
+      "hand": 1,
+      "dmg": "agi",
+      "spd": 1.6,
+      "rar": 2,
+      "reqs": "agi",
+      "reqv": 9,
+      "opts": [
+        [
+          "atk",
+          13
+        ],
+        [
+          "hit",
+          2
+        ]
+      ],
+      "hits": 3,
+      "cdr": 0,
+      "wt": 3,
+      "boss": 0,
+      "traits": "추가타+3, 명중+2, 출혈(20%)"
+    },
+    {
+      "n": "타이만",
+      "cat": "단검류",
+      "slot": "weapon",
+      "off": false,
+      "hand": 1,
+      "dmg": "agi",
+      "spd": 1.6,
+      "rar": 2,
+      "reqs": "agi",
+      "reqv": 9,
+      "opts": [
+        [
+          "atk",
+          11
+        ],
+        [
+          "hit",
+          4
+        ]
+      ],
+      "hits": 2,
+      "cdr": 0,
+      "wt": 3,
+      "boss": 0,
+      "traits": "추가타+2, 명중+4"
+    },
+    {
+      "n": "롱소드",
+      "cat": "한손검류",
+      "slot": "weapon",
+      "off": false,
+      "hand": 1,
+      "dmg": "str",
+      "spd": 1,
+      "rar": 0,
+      "reqs": "str",
+      "reqv": 7,
+      "opts": [
+        [
+          "atk",
+          8
+        ]
+      ],
+      "hits": 0,
+      "cdr": 0,
+      "wt": 3,
+      "boss": 0,
+      "traits": ""
+    },
+    {
+      "n": "레이피어",
+      "cat": "한손검류",
+      "slot": "weapon",
+      "off": false,
+      "hand": 1,
+      "dmg": "str",
+      "spd": 1,
+      "rar": 0,
+      "reqs": "str",
+      "reqv": 9,
+      "opts": [
+        [
+          "atk",
+          13
+        ],
+        [
+          "hit",
+          1
+        ]
+      ],
+      "hits": 2,
+      "cdr": 0,
+      "wt": 3,
+      "boss": 0,
+      "traits": "추가타+2, 명중+1, 소형몬스터데미지X1"
+    },
+    {
+      "n": "레이피어(미스릴)",
+      "cat": "한손검류",
+      "slot": "weapon",
+      "off": false,
+      "hand": 1,
+      "dmg": "str",
+      "spd": 1,
+      "rar": 2,
+      "reqs": "str",
+      "reqv": 9,
+      "opts": [
+        [
+          "atk",
+          13
+        ],
+        [
+          "hit",
+          1
+        ]
+      ],
+      "hits": 2,
+      "cdr": 0,
+      "wt": 3,
+      "boss": 0,
+      "traits": "추가타+2, 명중+1, 언데드데미지X1.2"
+    },
+    {
+      "n": "차인소드",
+      "cat": "한손검류",
+      "slot": "weapon",
+      "off": false,
+      "hand": 1,
+      "dmg": "str",
+      "spd": 1,
+      "rar": 2,
+      "reqs": "str",
+      "reqv": 10,
+      "opts": [
+        [
+          "atk",
+          14
+        ],
+        [
+          "hit",
+          2
+        ]
+      ],
+      "hits": 1,
+      "cdr": 0,
+      "wt": 3,
+      "boss": 0,
+      "traits": "추가타+1, 명중+2, 매혹(20%)"
+    },
+    {
+      "n": "은빛검",
+      "cat": "한손검류",
+      "slot": "weapon",
+      "off": false,
+      "hand": 1,
+      "dmg": "str",
+      "spd": 1,
+      "rar": 1,
+      "reqs": "str",
+      "reqv": 9,
+      "opts": [
+        [
+          "atk",
+          11
+        ]
+      ],
+      "hits": 1,
+      "cdr": 0,
+      "wt": 3,
+      "boss": 0,
+      "traits": "추가타+1, 언데드데미지X1.5"
+    },
+    {
+      "n": "오크군주의검",
+      "cat": "한손검류",
+      "slot": "weapon",
+      "off": false,
+      "hand": 1,
+      "dmg": "str",
+      "spd": 1,
+      "rar": 2,
+      "reqs": "str",
+      "reqv": 11,
+      "opts": [
+        [
+          "atk",
+          16
+        ],
+        [
+          "hit",
+          -2
+        ]
+      ],
+      "hits": 4,
+      "cdr": 0,
+      "wt": 3,
+      "boss": 1,
+      "traits": "추가타+4, 명중-2, 광폭화(30%)"
+    },
+    {
+      "n": "낡은대검",
+      "cat": "양손검류",
+      "slot": "weapon",
+      "off": false,
+      "hand": 2,
+      "dmg": "str",
+      "spd": 0.7,
+      "rar": 0,
+      "reqs": "str",
+      "reqv": 11,
+      "opts": [
+        [
+          "atk",
+          17
+        ]
+      ],
+      "hits": 0,
+      "cdr": 0,
+      "wt": 7,
+      "boss": 0,
+      "traits": ""
+    },
+    {
+      "n": "대검",
+      "cat": "양손검류",
+      "slot": "weapon",
+      "off": false,
+      "hand": 2,
+      "dmg": "str",
+      "spd": 0.7,
+      "rar": 0,
+      "reqs": "str",
+      "reqv": 13,
+      "opts": [
+        [
+          "atk",
+          20
+        ]
+      ],
+      "hits": 4,
+      "cdr": 0,
+      "wt": 7,
+      "boss": 0,
+      "traits": "추가타+4"
+    },
+    {
+      "n": "그레이튼소드",
+      "cat": "양손검류",
+      "slot": "weapon",
+      "off": false,
+      "hand": 2,
+      "dmg": "str",
+      "spd": 0.7,
+      "rar": 2,
+      "reqs": "str",
+      "reqv": 15,
+      "opts": [
+        [
+          "atk",
+          23
+        ]
+      ],
+      "hits": 4,
+      "cdr": 0,
+      "wt": 7,
+      "boss": 1,
+      "traits": "추가타+4, 방어력약화(50%)"
+    },
+    {
+      "n": "워엑스",
+      "cat": "양손검류",
+      "slot": "weapon",
+      "off": false,
+      "hand": 2,
+      "dmg": "str",
+      "spd": 0.7,
+      "rar": 1,
+      "reqs": "str",
+      "reqv": 11,
+      "opts": [
+        [
+          "atk",
+          15
+        ],
+        [
+          "hit",
+          2
+        ]
+      ],
+      "hits": 3,
+      "cdr": 0,
+      "wt": 7,
+      "boss": 0,
+      "traits": "추가타+3, 명중+2"
+    },
+    {
+      "n": "할버드",
+      "cat": "양손검류",
+      "slot": "weapon",
+      "off": false,
+      "hand": 2,
+      "dmg": "str",
+      "spd": 0.7,
+      "rar": 1,
+      "reqs": "str",
+      "reqv": 14,
+      "opts": [
+        [
+          "atk",
+          22
+        ],
+        [
+          "hit",
+          2
+        ]
+      ],
+      "hits": 3,
+      "cdr": 0,
+      "wt": 7,
+      "boss": 0,
+      "traits": "추가타+3, 명중+2"
+    },
+    {
+      "n": "창",
+      "cat": "양손검류",
+      "slot": "weapon",
+      "off": false,
+      "hand": 2,
+      "dmg": "str",
+      "spd": 0.7,
+      "rar": 0,
+      "reqs": "str",
+      "reqv": 11,
+      "opts": [
+        [
+          "atk",
+          16
+        ],
+        [
+          "hit",
+          1
+        ]
+      ],
+      "hits": 2,
+      "cdr": 0,
+      "wt": 7,
+      "boss": 0,
+      "traits": "추가타+2, 명중+1"
+    },
+    {
+      "n": "낡은창",
+      "cat": "양손검류",
+      "slot": "weapon",
+      "off": false,
+      "hand": 2,
+      "dmg": "str",
+      "spd": 0.7,
+      "rar": 0,
+      "reqs": "str",
+      "reqv": 11,
+      "opts": [
+        [
+          "atk",
+          15
+        ],
+        [
+          "hit",
+          1
+        ]
+      ],
+      "hits": 1,
+      "cdr": 0,
+      "wt": 7,
+      "boss": 0,
+      "traits": "추가타+1, 명중+1"
+    },
+    {
+      "n": "오크군주의 대검",
+      "cat": "양손검류",
+      "slot": "weapon",
+      "off": false,
+      "hand": 2,
+      "dmg": "str",
+      "spd": 0.7,
+      "rar": 2,
+      "reqs": "str",
+      "reqv": 17,
+      "opts": [
+        [
+          "atk",
+          28
+        ],
+        [
+          "hit",
+          -2
+        ]
+      ],
+      "hits": 5,
+      "cdr": 0,
+      "wt": 7,
+      "boss": 1,
+      "traits": "추가타+5, 명중-2, 스턴(20%)"
+    },
+    {
+      "n": "낡은메이스",
+      "cat": "둔기류",
+      "slot": "weapon",
+      "off": false,
+      "hand": 1,
+      "dmg": "str",
+      "spd": 0.8,
+      "rar": 0,
+      "reqs": "str",
+      "reqv": 7,
+      "opts": [
+        [
+          "atk",
+          9
+        ],
+        [
+          "hit",
+          -1
+        ]
+      ],
+      "hits": 0,
+      "cdr": 0,
+      "wt": 3,
+      "boss": 0,
+      "traits": "명중-1"
+    },
+    {
+      "n": "메이스",
+      "cat": "둔기류",
+      "slot": "weapon",
+      "off": false,
+      "hand": 1,
+      "dmg": "str",
+      "spd": 0.8,
+      "rar": 0,
+      "reqs": "str",
+      "reqv": 9,
+      "opts": [
+        [
+          "atk",
+          12
+        ]
+      ],
+      "hits": 0,
+      "cdr": 0,
+      "wt": 3,
+      "boss": 0,
+      "traits": ""
+    },
+    {
+      "n": "철퇴",
+      "cat": "둔기류",
+      "slot": "weapon",
+      "off": false,
+      "hand": 1,
+      "dmg": "str",
+      "spd": 0.8,
+      "rar": 1,
+      "reqs": "str",
+      "reqv": 11,
+      "opts": [
+        [
+          "atk",
+          15
+        ],
+        [
+          "hit",
+          -1
+        ]
+      ],
+      "hits": 2,
+      "cdr": 0,
+      "wt": 3,
+      "boss": 0,
+      "traits": "추가타+2, 명중-1"
+    },
+    {
+      "n": "은빛메이스",
+      "cat": "둔기류",
+      "slot": "weapon",
+      "off": false,
+      "hand": 1,
+      "dmg": "str",
+      "spd": 0.8,
+      "rar": 1,
+      "reqs": "str",
+      "reqv": 10,
+      "opts": [
+        [
+          "atk",
+          14
+        ]
+      ],
+      "hits": 0,
+      "cdr": 0,
+      "wt": 3,
+      "boss": 0,
+      "traits": "언데드데미지X1.5"
+    },
+    {
+      "n": "성전사의철퇴",
+      "cat": "둔기류",
+      "slot": "weapon",
+      "off": false,
+      "hand": 1,
+      "dmg": "str",
+      "spd": 0.8,
+      "rar": 2,
+      "reqs": "str",
+      "reqv": 12,
+      "opts": [
+        [
+          "atk",
+          18
+        ]
+      ],
+      "hits": 2,
+      "cdr": 0,
+      "wt": 3,
+      "boss": 0,
+      "traits": "추가타+2, 언데드데미지X1.7"
+    },
+    {
+      "n": "오우거해머",
+      "cat": "둔기류",
+      "slot": "weapon",
+      "off": false,
+      "hand": 1,
+      "dmg": "str",
+      "spd": 0.8,
+      "rar": 2,
+      "reqs": "str",
+      "reqv": 13,
+      "opts": [
+        [
+          "atk",
+          21
+        ],
+        [
+          "hit",
+          -2
+        ]
+      ],
+      "hits": 4,
+      "cdr": 0,
+      "wt": 3,
+      "boss": 0,
+      "traits": "추가타+4, 명중-2"
+    },
+    {
+      "n": "심판의둔기",
+      "cat": "둔기류",
+      "slot": "weapon",
+      "off": false,
+      "hand": 1,
+      "dmg": "str",
+      "spd": 0.8,
+      "rar": 2,
+      "reqs": "str",
+      "reqv": 13,
+      "opts": [
+        [
+          "atk",
+          19
+        ]
+      ],
+      "hits": 3,
+      "cdr": 0,
+      "wt": 3,
+      "boss": 0,
+      "traits": "추가타+3, 스턴(20%)"
+    },
+    {
+      "n": "고대전투망치",
+      "cat": "둔기류",
+      "slot": "weapon",
+      "off": false,
+      "hand": 1,
+      "dmg": "str",
+      "spd": 0.8,
+      "rar": 2,
+      "reqs": "str",
+      "reqv": 15,
+      "opts": [
+        [
+          "atk",
+          24
+        ]
+      ],
+      "hits": 5,
+      "cdr": 0,
+      "wt": 3,
+      "boss": 0,
+      "traits": "추가타+5, 방어력약화(30%)"
+    },
+    {
+      "n": "나무지팡이",
+      "cat": "스태프류",
+      "slot": "weapon",
+      "off": false,
+      "hand": 1,
+      "dmg": "int",
+      "spd": 0.9,
+      "rar": 0,
+      "reqs": "int",
+      "reqv": 5,
+      "opts": [
+        [
+          "atk",
+          5
+        ]
+      ],
+      "hits": 0,
+      "cdr": 0,
+      "wt": 3,
+      "boss": 0,
+      "traits": ""
+    },
+    {
+      "n": "낡은스태프",
+      "cat": "스태프류",
+      "slot": "weapon",
+      "off": false,
+      "hand": 1,
+      "dmg": "int",
+      "spd": 0.9,
+      "rar": 0,
+      "reqs": "int",
+      "reqv": 6,
+      "opts": [
+        [
+          "atk",
+          6
+        ],
+        [
+          "hit",
+          -1
+        ]
+      ],
+      "hits": 0,
+      "cdr": 0,
+      "wt": 3,
+      "boss": 0,
+      "traits": "명중-1"
+    },
+    {
+      "n": "견습마법사지팡이",
+      "cat": "스태프류",
+      "slot": "weapon",
+      "off": false,
+      "hand": 1,
+      "dmg": "int",
+      "spd": 0.9,
+      "rar": 0,
+      "reqs": "int",
+      "reqv": 7,
+      "opts": [
+        [
+          "atk",
+          8
+        ]
+      ],
+      "hits": 0,
+      "cdr": 0,
+      "wt": 3,
+      "boss": 0,
+      "traits": "마법데미지X1.1"
+    },
+    {
+      "n": "화염스태프",
+      "cat": "스태프류",
+      "slot": "weapon",
+      "off": false,
+      "hand": 1,
+      "dmg": "int",
+      "spd": 0.9,
+      "rar": 1,
+      "reqs": "int",
+      "reqv": 9,
+      "opts": [
+        [
+          "atk",
+          11
+        ]
+      ],
+      "hits": 0,
+      "cdr": 0,
+      "wt": 3,
+      "boss": 0,
+      "traits": "화염데미지X1.3"
+    },
+    {
+      "n": "얼음스태프",
+      "cat": "스태프류",
+      "slot": "weapon",
+      "off": false,
+      "hand": 1,
+      "dmg": "int",
+      "spd": 0.9,
+      "rar": 1,
+      "reqs": "int",
+      "reqv": 9,
+      "opts": [
+        [
+          "atk",
+          11
+        ]
+      ],
+      "hits": 0,
+      "cdr": 0,
+      "wt": 3,
+      "boss": 1,
+      "traits": "냉기데미지X1.3, 둔화(20%)"
+    },
+    {
+      "n": "번개스태프",
+      "cat": "스태프류",
+      "slot": "weapon",
+      "off": false,
+      "hand": 1,
+      "dmg": "int",
+      "spd": 0.9,
+      "rar": 1,
+      "reqs": "int",
+      "reqv": 9,
+      "opts": [
+        [
+          "atk",
+          12
+        ],
+        [
+          "hit",
+          2
+        ]
+      ],
+      "hits": 2,
+      "cdr": 0,
+      "wt": 3,
+      "boss": 0,
+      "traits": "추가타+2, 명중+2"
+    },
+    {
+      "n": "현자의스태프",
+      "cat": "스태프류",
+      "slot": "weapon",
+      "off": false,
+      "hand": 1,
+      "dmg": "int",
+      "spd": 0.9,
+      "rar": 2,
+      "reqs": "int",
+      "reqv": 11,
+      "opts": [
+        [
+          "atk",
+          15
+        ],
+        [
+          "mp",
+          8
+        ]
+      ],
+      "hits": 0,
+      "cdr": 0,
+      "wt": 3,
+      "boss": 1,
+      "traits": "마법데미지X1.5, MP회복+2"
+    },
+    {
+      "n": "대마법사의지팡이",
+      "cat": "스태프류",
+      "slot": "weapon",
+      "off": false,
+      "hand": 1,
+      "dmg": "int",
+      "spd": 0.9,
+      "rar": 2,
+      "reqs": "int",
+      "reqv": 12,
+      "opts": [
+        [
+          "atk",
+          18
+        ]
+      ],
+      "hits": 0,
+      "cdr": 10,
+      "wt": 3,
+      "boss": 1,
+      "traits": "마법데미지X1.7, 스킬쿨감(10%)"
+    },
+    {
+      "n": "낡은방패",
+      "cat": "방패류",
+      "slot": "offhand",
+      "off": true,
+      "hand": 1,
+      "dmg": "str",
+      "spd": 1,
+      "rar": 0,
+      "reqs": "vit",
+      "reqv": 5,
+      "opts": [
+        [
+          "def",
+          3
+        ],
+        [
+          "eva",
+          -1
+        ]
+      ],
+      "hits": 0,
+      "cdr": 0,
+      "wt": 4,
+      "boss": 0,
+      "traits": "회피-1"
+    },
+    {
+      "n": "나무방패",
+      "cat": "방패류",
+      "slot": "offhand",
+      "off": true,
+      "hand": 1,
+      "dmg": "str",
+      "spd": 1,
+      "rar": 0,
+      "reqs": "vit",
+      "reqv": 5,
+      "opts": [
+        [
+          "def",
+          4
+        ]
+      ],
+      "hits": 0,
+      "cdr": 0,
+      "wt": 4,
+      "boss": 0,
+      "traits": ""
+    },
+    {
+      "n": "철방패",
+      "cat": "방패류",
+      "slot": "offhand",
+      "off": true,
+      "hand": 1,
+      "dmg": "str",
+      "spd": 1,
+      "rar": 0,
+      "reqs": "str",
+      "reqv": 7,
+      "opts": [
+        [
+          "def",
+          6
+        ],
+        [
+          "def",
+          2
+        ]
+      ],
+      "hits": 0,
+      "cdr": 0,
+      "wt": 4,
+      "boss": 0,
+      "traits": "방어력+2"
+    },
+    {
+      "n": "기사방패",
+      "cat": "방패류",
+      "slot": "offhand",
+      "off": true,
+      "hand": 1,
+      "dmg": "str",
+      "spd": 1,
+      "rar": 1,
+      "reqs": "str",
+      "reqv": 8,
+      "opts": [
+        [
+          "def",
+          8
+        ],
+        [
+          "def",
+          3
+        ],
+        [
+          "hit",
+          1
+        ]
+      ],
+      "hits": 0,
+      "cdr": 0,
+      "wt": 4,
+      "boss": 0,
+      "traits": "방어력+3, 명중+1"
+    },
+    {
+      "n": "은빛방패",
+      "cat": "방패류",
+      "slot": "offhand",
+      "off": true,
+      "hand": 1,
+      "dmg": "str",
+      "spd": 1,
+      "rar": 1,
+      "reqs": "vit",
+      "reqv": 7,
+      "opts": [
+        [
+          "def",
+          7
+        ]
+      ],
+      "hits": 0,
+      "cdr": 0,
+      "wt": 4,
+      "boss": 0,
+      "traits": "언데드피해감소(20%)"
+    },
+    {
+      "n": "가시방패",
+      "cat": "방패류",
+      "slot": "offhand",
+      "off": true,
+      "hand": 1,
+      "dmg": "str",
+      "spd": 1,
+      "rar": 1,
+      "reqs": "str",
+      "reqv": 8,
+      "opts": [
+        [
+          "def",
+          9
+        ]
+      ],
+      "hits": 0,
+      "cdr": 0,
+      "wt": 4,
+      "boss": 1,
+      "traits": "반격(15%)"
+    },
+    {
+      "n": "수호자의방패",
+      "cat": "방패류",
+      "slot": "offhand",
+      "off": true,
+      "hand": 1,
+      "dmg": "str",
+      "spd": 1,
+      "rar": 2,
+      "reqs": "vit",
+      "reqv": 10,
+      "opts": [
+        [
+          "def",
+          11
+        ],
+        [
+          "hp",
+          30
+        ]
+      ],
+      "hits": 0,
+      "cdr": 0,
+      "wt": 4,
+      "boss": 0,
+      "traits": "피해감소(10%), HP+30"
+    },
+    {
+      "n": "성기사의방패",
+      "cat": "방패류",
+      "slot": "offhand",
+      "off": true,
+      "hand": 1,
+      "dmg": "str",
+      "spd": 1,
+      "rar": 2,
+      "reqs": "str",
+      "reqv": 11,
+      "opts": [
+        [
+          "def",
+          13
+        ],
+        [
+          "def",
+          5
+        ]
+      ],
+      "hits": 0,
+      "cdr": 0,
+      "wt": 4,
+      "boss": 1,
+      "traits": "방어력+5, 스턴저항(30%)"
+    },
+    {
+      "n": "낡은천갑옷",
+      "cat": "갑옷류",
+      "slot": "armor",
+      "off": false,
+      "hand": 1,
+      "dmg": "str",
+      "spd": 1,
+      "rar": 0,
+      "reqs": null,
+      "reqv": 0,
+      "opts": [
+        [
+          "def",
+          2
+        ]
+      ],
+      "hits": 0,
+      "cdr": 0,
+      "wt": 4,
+      "boss": 0,
+      "traits": ""
+    },
+    {
+      "n": "가죽갑옷",
+      "cat": "갑옷류",
+      "slot": "armor",
+      "off": false,
+      "hand": 1,
+      "dmg": "str",
+      "spd": 1,
+      "rar": 0,
+      "reqs": "agi",
+      "reqv": 5,
+      "opts": [
+        [
+          "def",
+          4
+        ],
+        [
+          "eva",
+          1
+        ]
+      ],
+      "hits": 0,
+      "cdr": 0,
+      "wt": 4,
+      "boss": 0,
+      "traits": "회피+1"
+    },
+    {
+      "n": "사슬갑옷",
+      "cat": "갑옷류",
+      "slot": "armor",
+      "off": false,
+      "hand": 1,
+      "dmg": "str",
+      "spd": 1,
+      "rar": 0,
+      "reqs": "str",
+      "reqv": 7,
+      "opts": [
+        [
+          "def",
+          6
+        ],
+        [
+          "def",
+          1
+        ]
+      ],
+      "hits": 0,
+      "cdr": 0,
+      "wt": 4,
+      "boss": 0,
+      "traits": "방어력+1"
+    },
+    {
+      "n": "철갑옷",
+      "cat": "갑옷류",
+      "slot": "armor",
+      "off": false,
+      "hand": 1,
+      "dmg": "str",
+      "spd": 1,
+      "rar": 0,
+      "reqs": "str",
+      "reqv": 8,
+      "opts": [
+        [
+          "def",
+          9
+        ],
+        [
+          "eva",
+          -1
+        ],
+        [
+          "hp",
+          20
+        ]
+      ],
+      "hits": 0,
+      "cdr": 0,
+      "wt": 4,
+      "boss": 0,
+      "traits": "회피-1, HP+20"
+    },
+    {
+      "n": "마법사의로브",
+      "cat": "갑옷류",
+      "slot": "armor",
+      "off": false,
+      "hand": 1,
+      "dmg": "str",
+      "spd": 1,
+      "rar": 1,
+      "reqs": "int",
+      "reqv": 6,
+      "opts": [
+        [
+          "def",
+          5
+        ],
+        [
+          "mp",
+          25
+        ]
+      ],
+      "hits": 0,
+      "cdr": 0,
+      "wt": 4,
+      "boss": 1,
+      "traits": "MP+25, 마법피해감소(10%)"
+    },
+    {
+      "n": "은빛갑옷",
+      "cat": "갑옷류",
+      "slot": "armor",
+      "off": false,
+      "hand": 1,
+      "dmg": "str",
+      "spd": 1,
+      "rar": 1,
+      "reqs": "str",
+      "reqv": 9,
+      "opts": [
+        [
+          "def",
+          10
+        ]
+      ],
+      "hits": 0,
+      "cdr": 0,
+      "wt": 4,
+      "boss": 0,
+      "traits": "언데드피해감소(20%)"
+    },
+    {
+      "n": "기사단갑옷",
+      "cat": "갑옷류",
+      "slot": "armor",
+      "off": false,
+      "hand": 1,
+      "dmg": "str",
+      "spd": 1,
+      "rar": 2,
+      "reqs": "str",
+      "reqv": 11,
+      "opts": [
+        [
+          "def",
+          13
+        ],
+        [
+          "def",
+          4
+        ],
+        [
+          "hp",
+          40
+        ]
+      ],
+      "hits": 0,
+      "cdr": 0,
+      "wt": 4,
+      "boss": 1,
+      "traits": "방어력+4, HP+40"
+    },
+    {
+      "n": "오크군주의갑옷",
+      "cat": "갑옷류",
+      "slot": "armor",
+      "off": false,
+      "hand": 1,
+      "dmg": "str",
+      "spd": 1,
+      "rar": 2,
+      "reqs": "str",
+      "reqv": 12,
+      "opts": [
+        [
+          "def",
+          15
+        ],
+        [
+          "def",
+          5
+        ]
+      ],
+      "hits": 0,
+      "cdr": 0,
+      "wt": 4,
+      "boss": 1,
+      "traits": "방어력+5, 광폭화저항(30%)"
+    },
+    {
+      "n": "낡은투구",
+      "cat": "투구류",
+      "slot": "helm",
+      "off": false,
+      "hand": 1,
+      "dmg": "str",
+      "spd": 1,
+      "rar": 0,
+      "reqs": "vit",
+      "reqv": 4,
+      "opts": [
+        [
+          "def",
+          1
+        ]
+      ],
+      "hits": 0,
+      "cdr": 0,
+      "wt": 2,
+      "boss": 0,
+      "traits": ""
+    },
+    {
+      "n": "가죽모자",
+      "cat": "투구류",
+      "slot": "helm",
+      "off": false,
+      "hand": 1,
+      "dmg": "str",
+      "spd": 1,
+      "rar": 0,
+      "reqs": "agi",
+      "reqv": 4,
+      "opts": [
+        [
+          "def",
+          2
+        ],
+        [
+          "eva",
+          1
+        ]
+      ],
+      "hits": 0,
+      "cdr": 0,
+      "wt": 2,
+      "boss": 0,
+      "traits": "회피+1"
+    },
+    {
+      "n": "철투구",
+      "cat": "투구류",
+      "slot": "helm",
+      "off": false,
+      "hand": 1,
+      "dmg": "str",
+      "spd": 1,
+      "rar": 0,
+      "reqs": "str",
+      "reqv": 5,
+      "opts": [
+        [
+          "def",
+          4
+        ],
+        [
+          "def",
+          1
+        ]
+      ],
+      "hits": 0,
+      "cdr": 0,
+      "wt": 2,
+      "boss": 0,
+      "traits": "방어력+1"
+    },
+    {
+      "n": "마법사의모자",
+      "cat": "투구류",
+      "slot": "helm",
+      "off": false,
+      "hand": 1,
+      "dmg": "str",
+      "spd": 1,
+      "rar": 0,
+      "reqs": "int",
+      "reqv": 5,
+      "opts": [
+        [
+          "def",
+          3
+        ],
+        [
+          "mp",
+          15
+        ]
+      ],
+      "hits": 0,
+      "cdr": 0,
+      "wt": 2,
+      "boss": 0,
+      "traits": "MP+15"
+    },
+    {
+      "n": "은빛투구",
+      "cat": "투구류",
+      "slot": "helm",
+      "off": false,
+      "hand": 1,
+      "dmg": "str",
+      "spd": 1,
+      "rar": 1,
+      "reqs": "vit",
+      "reqv": 6,
+      "opts": [
+        [
+          "def",
+          5
+        ]
+      ],
+      "hits": 0,
+      "cdr": 0,
+      "wt": 2,
+      "boss": 0,
+      "traits": "언데드피해감소(10%)"
+    },
+    {
+      "n": "전사의투구",
+      "cat": "투구류",
+      "slot": "helm",
+      "off": false,
+      "hand": 1,
+      "dmg": "str",
+      "spd": 1,
+      "rar": 1,
+      "reqs": "str",
+      "reqv": 7,
+      "opts": [
+        [
+          "def",
+          6
+        ],
+        [
+          "hp",
+          25
+        ],
+        [
+          "hit",
+          1
+        ]
+      ],
+      "hits": 0,
+      "cdr": 0,
+      "wt": 2,
+      "boss": 1,
+      "traits": "HP+25, 명중+1"
+    },
+    {
+      "n": "현자의모자",
+      "cat": "투구류",
+      "slot": "helm",
+      "off": false,
+      "hand": 1,
+      "dmg": "str",
+      "spd": 1,
+      "rar": 2,
+      "reqs": "int",
+      "reqv": 6,
+      "opts": [
+        [
+          "def",
+          5
+        ],
+        [
+          "mp",
+          8
+        ]
+      ],
+      "hits": 0,
+      "cdr": 5,
+      "wt": 2,
+      "boss": 0,
+      "traits": "MP회복+2, 스킬쿨감(5%)"
+    },
+    {
+      "n": "고대기사의투구",
+      "cat": "투구류",
+      "slot": "helm",
+      "off": false,
+      "hand": 1,
+      "dmg": "str",
+      "spd": 1,
+      "rar": 2,
+      "reqs": "str",
+      "reqv": 8,
+      "opts": [
+        [
+          "def",
+          8
+        ],
+        [
+          "def",
+          3
+        ]
+      ],
+      "hits": 0,
+      "cdr": 0,
+      "wt": 2,
+      "boss": 1,
+      "traits": "방어력+3, 스턴저항(20%)"
+    },
+    {
+      "n": "낡은장갑",
+      "cat": "장갑류",
+      "slot": "glove",
+      "off": false,
+      "hand": 1,
+      "dmg": "str",
+      "spd": 1,
+      "rar": 0,
+      "reqs": null,
+      "reqv": 0,
+      "opts": [
+        [
+          "def",
+          1
+        ]
+      ],
+      "hits": 0,
+      "cdr": 0,
+      "wt": 2,
+      "boss": 0,
+      "traits": ""
+    },
+    {
+      "n": "가죽장갑",
+      "cat": "장갑류",
+      "slot": "glove",
+      "off": false,
+      "hand": 1,
+      "dmg": "str",
+      "spd": 1,
+      "rar": 0,
+      "reqs": "agi",
+      "reqv": 4,
+      "opts": [
+        [
+          "def",
+          2
+        ],
+        [
+          "hit",
+          1
+        ]
+      ],
+      "hits": 0,
+      "cdr": 0,
+      "wt": 2,
+      "boss": 0,
+      "traits": "명중+1"
+    },
+    {
+      "n": "철장갑",
+      "cat": "장갑류",
+      "slot": "glove",
+      "off": false,
+      "hand": 1,
+      "dmg": "str",
+      "spd": 1,
+      "rar": 0,
+      "reqs": "str",
+      "reqv": 5,
+      "opts": [
+        [
+          "def",
+          3
+        ],
+        [
+          "atk",
+          1
+        ]
+      ],
+      "hits": 0,
+      "cdr": 0,
+      "wt": 2,
+      "boss": 0,
+      "traits": "공격력+1"
+    },
+    {
+      "n": "전투장갑",
+      "cat": "장갑류",
+      "slot": "glove",
+      "off": false,
+      "hand": 1,
+      "dmg": "str",
+      "spd": 1,
+      "rar": 1,
+      "reqs": "str",
+      "reqv": 5,
+      "opts": [
+        [
+          "def",
+          4
+        ],
+        [
+          "atk",
+          2
+        ],
+        [
+          "hit",
+          1
+        ]
+      ],
+      "hits": 0,
+      "cdr": 0,
+      "wt": 2,
+      "boss": 0,
+      "traits": "공격력+2, 명중+1"
+    },
+    {
+      "n": "암살자의장갑",
+      "cat": "장갑류",
+      "slot": "glove",
+      "off": false,
+      "hand": 1,
+      "dmg": "str",
+      "spd": 1,
+      "rar": 1,
+      "reqs": "agi",
+      "reqv": 5,
+      "opts": [
+        [
+          "def",
+          3
+        ],
+        [
+          "crit",
+          5
+        ],
+        [
+          "hit",
+          2
+        ]
+      ],
+      "hits": 0,
+      "cdr": 0,
+      "wt": 2,
+      "boss": 1,
+      "traits": "크리티컬+5%, 명중+2"
+    },
+    {
+      "n": "마력장갑",
+      "cat": "장갑류",
+      "slot": "glove",
+      "off": false,
+      "hand": 1,
+      "dmg": "str",
+      "spd": 1,
+      "rar": 1,
+      "reqs": "int",
+      "reqv": 5,
+      "opts": [
+        [
+          "def",
+          3
+        ]
+      ],
+      "hits": 0,
+      "cdr": 0,
+      "wt": 2,
+      "boss": 0,
+      "traits": "마법데미지X1.1"
+    },
+    {
+      "n": "광전사의장갑",
+      "cat": "장갑류",
+      "slot": "glove",
+      "off": false,
+      "hand": 1,
+      "dmg": "str",
+      "spd": 1,
+      "rar": 2,
+      "reqs": "str",
+      "reqv": 6,
+      "opts": [
+        [
+          "def",
+          5
+        ],
+        [
+          "atk",
+          3
+        ],
+        [
+          "def",
+          -1
+        ]
+      ],
+      "hits": 0,
+      "cdr": 0,
+      "wt": 2,
+      "boss": 0,
+      "traits": "공격력+3, 방어력-1"
+    },
+    {
+      "n": "성전사의장갑",
+      "cat": "장갑류",
+      "slot": "glove",
+      "off": false,
+      "hand": 1,
+      "dmg": "str",
+      "spd": 1,
+      "rar": 2,
+      "reqs": "str",
+      "reqv": 6,
+      "opts": [
+        [
+          "def",
+          5
+        ],
+        [
+          "atk",
+          2
+        ]
+      ],
+      "hits": 0,
+      "cdr": 0,
+      "wt": 2,
+      "boss": 0,
+      "traits": "언데드데미지X1.3, 공격력+2"
+    },
+    {
+      "n": "낡은신발",
+      "cat": "신발류",
+      "slot": "boot",
+      "off": false,
+      "hand": 1,
+      "dmg": "str",
+      "spd": 1,
+      "rar": 0,
+      "reqs": null,
+      "reqv": 0,
+      "opts": [
+        [
+          "def",
+          1
+        ]
+      ],
+      "hits": 0,
+      "cdr": 0,
+      "wt": 4,
+      "boss": 0,
+      "traits": ""
+    },
+    {
+      "n": "가죽신발",
+      "cat": "신발류",
+      "slot": "boot",
+      "off": false,
+      "hand": 1,
+      "dmg": "str",
+      "spd": 1,
+      "rar": 0,
+      "reqs": "agi",
+      "reqv": 4,
+      "opts": [
+        [
+          "def",
+          2
+        ],
+        [
+          "eva",
+          1
+        ]
+      ],
+      "hits": 0,
+      "cdr": 0,
+      "wt": 4,
+      "boss": 0,
+      "traits": "회피+1"
+    },
+    {
+      "n": "여행자의신발",
+      "cat": "신발류",
+      "slot": "boot",
+      "off": false,
+      "hand": 1,
+      "dmg": "str",
+      "spd": 1,
+      "rar": 0,
+      "reqs": "vit",
+      "reqv": 4,
+      "opts": [
+        [
+          "def",
+          2
+        ],
+        [
+          "hp",
+          10
+        ]
+      ],
+      "hits": 0,
+      "cdr": 0,
+      "wt": 4,
+      "boss": 0,
+      "traits": "HP+10"
+    },
+    {
+      "n": "철부츠",
+      "cat": "신발류",
+      "slot": "boot",
+      "off": false,
+      "hand": 1,
+      "dmg": "str",
+      "spd": 1,
+      "rar": 0,
+      "reqs": "str",
+      "reqv": 5,
+      "opts": [
+        [
+          "def",
+          4
+        ],
+        [
+          "def",
+          1
+        ],
+        [
+          "eva",
+          -1
+        ]
+      ],
+      "hits": 0,
+      "cdr": 0,
+      "wt": 4,
+      "boss": 0,
+      "traits": "방어력+1, 회피-1"
+    },
+    {
+      "n": "민첩의부츠",
+      "cat": "신발류",
+      "slot": "boot",
+      "off": false,
+      "hand": 1,
+      "dmg": "str",
+      "spd": 1,
+      "rar": 1,
+      "reqs": "agi",
+      "reqv": 5,
+      "opts": [
+        [
+          "def",
+          3
+        ],
+        [
+          "eva",
+          2
+        ],
+        [
+          "hit",
+          1
+        ]
+      ],
+      "hits": 0,
+      "cdr": 0,
+      "wt": 4,
+      "boss": 0,
+      "traits": "회피+2, 명중+1"
+    },
+    {
+      "n": "마법사의신발",
+      "cat": "신발류",
+      "slot": "boot",
+      "off": false,
+      "hand": 1,
+      "dmg": "str",
+      "spd": 1,
+      "rar": 1,
+      "reqs": "int",
+      "reqv": 5,
+      "opts": [
+        [
+          "def",
+          3
+        ],
+        [
+          "mp",
+          20
+        ],
+        [
+          "mp",
+          4
+        ]
+      ],
+      "hits": 0,
+      "cdr": 0,
+      "wt": 4,
+      "boss": 1,
+      "traits": "MP+20, MP회복+1"
+    },
+    {
+      "n": "그림자부츠",
+      "cat": "신발류",
+      "slot": "boot",
+      "off": false,
+      "hand": 1,
+      "dmg": "str",
+      "spd": 1,
+      "rar": 2,
+      "reqs": "agi",
+      "reqv": 5,
+      "opts": [
+        [
+          "def",
+          4
+        ],
+        [
+          "eva",
+          3
+        ],
+        [
+          "crit",
+          3
+        ]
+      ],
+      "hits": 0,
+      "cdr": 0,
+      "wt": 4,
+      "boss": 0,
+      "traits": "회피+3, 크리티컬+3%"
+    },
+    {
+      "n": "수호자의부츠",
+      "cat": "신발류",
+      "slot": "boot",
+      "off": false,
+      "hand": 1,
+      "dmg": "str",
+      "spd": 1,
+      "rar": 2,
+      "reqs": "vit",
+      "reqv": 7,
+      "opts": [
+        [
+          "def",
+          6
+        ],
+        [
+          "def",
+          2
+        ]
+      ],
+      "hits": 0,
+      "cdr": 0,
+      "wt": 4,
+      "boss": 1,
+      "traits": "방어력+2, 피해감소(5%)"
+    }
+  ],
+  "consumables": [
+    {
+      "k": "enh_scroll",
+      "n": "강화주문서",
+      "price": 200,
+      "desc": "대장간에서 장비 강화에 사용",
+      "use": null
+    },
+    {
+      "k": "protect_scroll",
+      "n": "보호주문서",
+      "price": 800,
+      "desc": "강화 실패 시 장비 파괴 방지",
+      "use": null
+    },
+    {
+      "k": "hp_potion",
+      "n": "체력 포션",
+      "price": 100,
+      "desc": "파티 전원 HP 50% 회복",
+      "use": "hp"
+    },
+    {
+      "k": "mp_potion",
+      "n": "마나 포션",
+      "price": 100,
+      "desc": "MP 50% 회복",
+      "use": "mp"
+    },
+    {
+      "k": "full_potion",
+      "n": "완전 회복 포션",
+      "price": 400,
+      "desc": "파티 전원 HP·MP 완전 회복",
+      "use": "full"
+    }
+  ]
+}

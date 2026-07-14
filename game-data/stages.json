@@ -1,0 +1,94 @@
+{
+  "source": "index(3).html",
+  "description": "Chapter, stage, difficulty, and progression rules.",
+  "chapterCount": 10,
+  "stagesPerChapter": 30,
+  "totalStagesPerDifficulty": 300,
+  "difficulties": [
+    {
+      "n": "일반",
+      "mult": 1,
+      "rew": 1,
+      "cls": "d0"
+    },
+    {
+      "n": "악몽",
+      "mult": 4.5,
+      "rew": 3,
+      "cls": "d1"
+    },
+    {
+      "n": "지옥",
+      "mult": 13,
+      "rew": 6,
+      "cls": "d2"
+    }
+  ],
+  "stageKindRules": [
+    {
+      "kind": "boss",
+      "rule": "stage % 10 === 0"
+    },
+    {
+      "kind": "mid",
+      "rule": "stage % 5 === 0 and not boss"
+    },
+    {
+      "kind": "normal",
+      "rule": "all other stages"
+    }
+  ],
+  "progression": {
+    "globalIndex": "(chapter - 1) * 30 + stage",
+    "nextStage": "stage < 30 ? stage + 1 : next chapter stage 1 until chapter 10",
+    "previousStage": "stage > 1 ? stage - 1 : previous chapter stage 30"
+  },
+  "chapterPools": {
+    "1": [
+      "고블린"
+    ],
+    "2": [
+      "오크"
+    ],
+    "3": [
+      "난쟁이"
+    ],
+    "4": [
+      "슬라임"
+    ],
+    "5": [
+      "고블린",
+      "오크"
+    ],
+    "6": [
+      "정령"
+    ],
+    "7": [
+      "리자드맨"
+    ],
+    "8": [
+      "스켈레톤"
+    ],
+    "9": [
+      "다크엘프"
+    ],
+    "10": [
+      "오크",
+      "서큐버스",
+      "골렘",
+      "정령"
+    ]
+  },
+  "chapterBosses": {
+    "1": "고블린 대왕",
+    "2": "오크 군주",
+    "3": "철벽 난쟁이왕",
+    "4": "킹 슬라임",
+    "5": "혼돈의 지휘관",
+    "6": "대정령",
+    "7": "리자드 로드",
+    "8": "해골 군주 리치",
+    "9": "다크엘프 여왕",
+    "10": "마왕"
+  }
+}

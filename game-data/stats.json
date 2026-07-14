@@ -1,0 +1,276 @@
+{
+  "source": "index(3).html",
+  "description": "Stats, level rules, class bases, rarity, affixes, and status effects.",
+  "maxLevel": 99,
+  "levelRules": {
+    "xpFor": "lv >= 99 ? Infinity : round(40 * lv^1.6 + 8 * 1.13^lv)",
+    "statPointsPerLevel": "3 + (lv % 10 === 0 ? 5 : 0)"
+  },
+  "stats": [
+    {
+      "key": "str",
+      "name": "힘",
+      "description": "근거리 피해 · 소지 무게"
+    },
+    {
+      "key": "agi",
+      "name": "민첩",
+      "description": "원거리 피해 · 공격속도"
+    },
+    {
+      "key": "int",
+      "name": "지능",
+      "description": "마법 피해 · MP"
+    },
+    {
+      "key": "vit",
+      "name": "체력",
+      "description": "HP · 방어력"
+    }
+  ],
+  "difficulties": [
+    {
+      "n": "일반",
+      "mult": 1,
+      "rew": 1,
+      "cls": "d0"
+    },
+    {
+      "n": "악몽",
+      "mult": 4.5,
+      "rew": 3,
+      "cls": "d1"
+    },
+    {
+      "n": "지옥",
+      "mult": 13,
+      "rew": 6,
+      "cls": "d2"
+    }
+  ],
+  "rarities": [
+    {
+      "name": "일반",
+      "color": "#7a7f8c"
+    },
+    {
+      "name": "레어",
+      "color": "#2f6fbf"
+    },
+    {
+      "name": "희귀",
+      "color": "#8e44ad"
+    }
+  ],
+  "affixes": [
+    {
+      "k": "atk",
+      "n": "공격력"
+    },
+    {
+      "k": "def",
+      "n": "방어력"
+    },
+    {
+      "k": "hp",
+      "n": "최대HP"
+    },
+    {
+      "k": "str",
+      "n": "힘"
+    },
+    {
+      "k": "agi",
+      "n": "민첩"
+    },
+    {
+      "k": "int",
+      "n": "지능"
+    },
+    {
+      "k": "vit",
+      "n": "체력"
+    },
+    {
+      "k": "crit",
+      "n": "치명타%"
+    },
+    {
+      "k": "critd",
+      "n": "치명피해%"
+    },
+    {
+      "k": "spd",
+      "n": "공속%"
+    },
+    {
+      "k": "mp",
+      "n": "최대MP"
+    }
+  ],
+  "classes": {
+    "전사": {
+      "sprite": "warrior",
+      "stat": "str",
+      "hpM": 1.35,
+      "spd": 0.95,
+      "base": {
+        "str": 8,
+        "agi": 4,
+        "int": 3,
+        "vit": 7
+      }
+    },
+    "궁수": {
+      "sprite": "archer",
+      "stat": "agi",
+      "hpM": 0.95,
+      "spd": 1.25,
+      "base": {
+        "str": 4,
+        "agi": 9,
+        "int": 3,
+        "vit": 4
+      }
+    },
+    "마법사": {
+      "sprite": "mage",
+      "stat": "int",
+      "hpM": 0.8,
+      "spd": 0.85,
+      "base": {
+        "str": 3,
+        "agi": 4,
+        "int": 10,
+        "vit": 3
+      }
+    },
+    "성직자": {
+      "sprite": "priest",
+      "stat": "int",
+      "hpM": 1.05,
+      "spd": 0.9,
+      "heal": true,
+      "base": {
+        "str": 4,
+        "agi": 4,
+        "int": 8,
+        "vit": 6
+      }
+    }
+  },
+  "classList": [
+    "전사",
+    "궁수",
+    "마법사",
+    "성직자"
+  ],
+  "recruitNames": [
+    "레온",
+    "미라",
+    "카일",
+    "세라",
+    "던컨",
+    "아리",
+    "로그",
+    "피오",
+    "베라",
+    "한나",
+    "제이",
+    "루나",
+    "가레스",
+    "실비",
+    "토르",
+    "에린"
+  ],
+  "statusEffects": {
+    "stun": {
+      "i": "💫",
+      "n": "기절",
+      "c": "#e0b020",
+      "bad": 1
+    },
+    "bleed": {
+      "i": "🩸",
+      "n": "출혈",
+      "c": "#c0392b",
+      "bad": 1
+    },
+    "poison": {
+      "i": "☠",
+      "n": "중독",
+      "c": "#6fae2a",
+      "bad": 1
+    },
+    "burn": {
+      "i": "🔥",
+      "n": "화상",
+      "c": "#e67e22",
+      "bad": 1
+    },
+    "slow": {
+      "i": "🐌",
+      "n": "둔화",
+      "c": "#5b9bd5",
+      "bad": 1
+    },
+    "atkDown": {
+      "i": "▼",
+      "n": "공약화",
+      "c": "#c0392b",
+      "bad": 1
+    },
+    "defDown": {
+      "i": "🩹",
+      "n": "방약화",
+      "c": "#c0392b",
+      "bad": 1
+    },
+    "hitDown": {
+      "i": "🌫",
+      "n": "명중↓",
+      "c": "#c0392b",
+      "bad": 1
+    },
+    "atkUp": {
+      "i": "▲",
+      "n": "공강화",
+      "c": "#217346"
+    },
+    "defUp": {
+      "i": "🔰",
+      "n": "방강화",
+      "c": "#217346"
+    },
+    "critUp": {
+      "i": "✴",
+      "n": "치명↑",
+      "c": "#217346"
+    },
+    "evaUp": {
+      "i": "💨",
+      "n": "회피↑",
+      "c": "#217346"
+    },
+    "hitUp": {
+      "i": "👁",
+      "n": "명중↑",
+      "c": "#217346"
+    },
+    "dmgRed": {
+      "i": "🧱",
+      "n": "피감",
+      "c": "#217346"
+    },
+    "taunt": {
+      "i": "📣",
+      "n": "도발",
+      "c": "#8e44ad"
+    },
+    "shield": {
+      "i": "🛡",
+      "n": "보호막",
+      "c": "#2f6fbf"
+    }
+  }
+}
