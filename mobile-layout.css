@@ -1,0 +1,132 @@
+/* Combat information must grow with its content; the arena keeps its own size. */
+.battle-row,
+.battle-row > .fighters,
+.battle-row .fighter,
+#runBox {
+  min-width: 0;
+  max-width: 100%;
+  box-sizing: border-box;
+}
+.battle-row .fighter {
+  height: auto;
+  min-height: 0;
+  max-height: none;
+  overflow: visible;
+}
+.battle-row .fighter .f-head > div:last-child,
+.battle-row .fighter .f-name {
+  min-width: 0;
+  max-width: 100%;
+}
+.battle-row .fighter .f-name {
+  white-space: normal;
+  overflow: visible;
+  text-overflow: clip;
+  overflow-wrap: anywhere;
+  line-height: 1.4;
+}
+.battle-row .fighter .status-row {
+  height: auto;
+  min-height: 26px;
+  max-height: none;
+  overflow: visible;
+  flex-wrap: wrap;
+  align-items: flex-start;
+}
+.battle-row .fighter .status-row > .status-chip {
+  flex: 0 1 auto;
+  min-width: 0;
+  max-width: 100%;
+  white-space: normal;
+  overflow: visible;
+  text-overflow: clip;
+  align-items: flex-start;
+}
+.status-chip-icon {
+  display: inline-flex;
+  flex: 0 0 auto;
+  align-items: center;
+  line-height: 1.4;
+}
+.status-chip-text {
+  display: block;
+  min-width: 0;
+  white-space: normal;
+  overflow-wrap: anywhere;
+  line-height: 1.4;
+}
+.status-chip-time { display: inline-block; white-space: nowrap; }
+.battle-row .fighter .pouch-row {
+  min-width: 0;
+  max-width: 100%;
+  white-space: normal;
+  overflow: visible;
+}
+.battle-row .fighter .pouch-row > span {
+  white-space: normal;
+  overflow: visible;
+  text-overflow: clip;
+}
+.battle-row .st-row { min-width: 0; max-width: 100%; }
+.battle-row .st-v,
+.battle-row .st-list { min-width: 0; max-width: 100%; }
+.battle-row .st-list li {
+  display: grid;
+  grid-template-columns: 18px minmax(0, 1fr) auto;
+  align-items: start;
+  min-width: 0;
+  gap: 4px 6px;
+}
+.battle-row .st-skill-name {
+  min-width: 0;
+  white-space: normal;
+  overflow-wrap: anywhere;
+  line-height: 1.5;
+}
+.battle-row .st-skill-mark { width: 18px; }
+.battle-row .st-tag { white-space: normal; line-height: 1.5; }
+.battle-row .enemy-skill-icons { height: auto; flex-wrap: wrap; overflow: visible; }
+.battle-row .spd {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(48px, 1fr);
+  align-items: center;
+  gap: 6px;
+}
+.battle-row .spd .lb {
+  width: auto;
+  min-width: 0;
+  max-width: 100%;
+  white-space: normal;
+  overflow-wrap: anywhere;
+  line-height: 1.4;
+}
+.run-foot { min-width: 0; flex-wrap: wrap; gap: 10px; }
+.run-foot > .act-row { min-width: 0; max-width: 100%; flex-wrap: wrap; }
+.run-foot select { min-width: 0; max-width: 100%; white-space: normal; }
+.tri > span { min-width: 0; max-width: 100%; overflow-wrap: anywhere; }
+@media (min-width: 900px) {
+  .battle-row .fighter { min-height: var(--bh); }
+}
+@media (max-width: 720px) {
+  .battle-row { grid-template-columns: minmax(0, 1fr); gap: 10px; }
+  .battle-row > .battle-cast { grid-column: 1; grid-row: auto; }
+  .battle-row > .fighters > .fighter {
+    grid-column: 1;
+    grid-row: auto;
+    padding: 12px;
+    font-size: 13px;
+  }
+  .battle-row .fighter .f-name { font-size: 15px; }
+  .battle-row .fighter .status-row { gap: 5px; }
+  .battle-row .st-list { gap: 5px; }
+  .battle-row .st-row .btn-sm { min-height: 32px; }
+  .run-foot { align-items: stretch; }
+  .run-foot > .act-row {
+    display: grid;
+    grid-template-columns: auto minmax(0, 1fr);
+    align-items: center;
+    width: 100%;
+  }
+  .run-foot select { width: 100%; min-height: 38px; }
+  .run-foot > button { width: 100%; min-height: 40px; white-space: normal; }
+}

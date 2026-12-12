@@ -1,0 +1,561 @@
+{
+  "regions": [
+    {
+      "dungeon": "gear",
+      "tier": 1,
+      "name": "이끼 덮인 숲",
+      "image": "img/regions/gear-01.webp",
+      "size": [
+        879,
+        169
+      ],
+      "atlasPanel": 1
+    },
+    {
+      "dungeon": "gear",
+      "tier": 2,
+      "name": "고블린 야영지",
+      "image": "img/regions/gear-02.webp",
+      "size": [
+        879,
+        169
+      ],
+      "atlasPanel": 2
+    },
+    {
+      "dungeon": "gear",
+      "tier": 3,
+      "name": "해골 무덤",
+      "image": "img/regions/gear-03.webp",
+      "size": [
+        879,
+        170
+      ],
+      "atlasPanel": 3
+    },
+    {
+      "dungeon": "gear",
+      "tier": 4,
+      "name": "거미 굴",
+      "image": "img/regions/gear-04.webp",
+      "size": [
+        879,
+        170
+      ],
+      "atlasPanel": 4
+    },
+    {
+      "dungeon": "gear",
+      "tier": 5,
+      "name": "오크 요새",
+      "image": "img/regions/gear-05.webp",
+      "size": [
+        879,
+        169
+      ],
+      "atlasPanel": 5
+    },
+    {
+      "dungeon": "gear",
+      "tier": 6,
+      "name": "리자드맨 습지",
+      "image": "img/regions/gear-06.webp",
+      "size": [
+        879,
+        169
+      ],
+      "atlasPanel": 6
+    },
+    {
+      "dungeon": "gear",
+      "tier": 7,
+      "name": "트롤 동굴",
+      "image": "img/regions/gear-07.webp",
+      "size": [
+        879,
+        170
+      ],
+      "atlasPanel": 7
+    },
+    {
+      "dungeon": "gear",
+      "tier": 8,
+      "name": "그림자 숲",
+      "image": "img/regions/gear-08.webp",
+      "size": [
+        879,
+        170
+      ],
+      "atlasPanel": 8
+    },
+    {
+      "dungeon": "gear",
+      "tier": 9,
+      "name": "망각의 미궁",
+      "image": "img/regions/gear-09.webp",
+      "size": [
+        879,
+        169
+      ],
+      "atlasPanel": 9
+    },
+    {
+      "dungeon": "gear",
+      "tier": 10,
+      "name": "용의 둥지",
+      "image": "img/regions/gear-10.webp",
+      "size": [
+        879,
+        169
+      ],
+      "atlasPanel": 10
+    },
+    {
+      "dungeon": "str",
+      "tier": 1,
+      "name": "쐐기 채석장",
+      "image": "img/regions/str-01.webp",
+      "size": [
+        879,
+        169
+      ],
+      "atlasPanel": 1
+    },
+    {
+      "dungeon": "str",
+      "tier": 2,
+      "name": "침목 제재소",
+      "image": "img/regions/str-02.webp",
+      "size": [
+        879,
+        169
+      ],
+      "atlasPanel": 2
+    },
+    {
+      "dungeon": "str",
+      "tier": 3,
+      "name": "검댕 대장간",
+      "image": "img/regions/str-03.webp",
+      "size": [
+        879,
+        170
+      ],
+      "atlasPanel": 3
+    },
+    {
+      "dungeon": "str",
+      "tier": 4,
+      "name": "쇠사슬 선창",
+      "image": "img/regions/str-04.webp",
+      "size": [
+        879,
+        170
+      ],
+      "atlasPanel": 4
+    },
+    {
+      "dungeon": "str",
+      "tier": 5,
+      "name": "황동 투기장",
+      "image": "img/regions/str-05.webp",
+      "size": [
+        879,
+        169
+      ],
+      "atlasPanel": 5
+    },
+    {
+      "dungeon": "str",
+      "tier": 6,
+      "name": "깨진 종탑",
+      "image": "img/regions/str-06.webp",
+      "size": [
+        879,
+        169
+      ],
+      "atlasPanel": 6
+    },
+    {
+      "dungeon": "str",
+      "tier": 7,
+      "name": "현무암 벼랑",
+      "image": "img/regions/str-07.webp",
+      "size": [
+        879,
+        170
+      ],
+      "atlasPanel": 7
+    },
+    {
+      "dungeon": "str",
+      "tier": 8,
+      "name": "청철 제련소",
+      "image": "img/regions/str-08.webp",
+      "size": [
+        879,
+        170
+      ],
+      "atlasPanel": 8
+    },
+    {
+      "dungeon": "str",
+      "tier": 9,
+      "name": "뼈언덕 격전지",
+      "image": "img/regions/str-09.webp",
+      "size": [
+        879,
+        169
+      ],
+      "atlasPanel": 9
+    },
+    {
+      "dungeon": "str",
+      "tier": 10,
+      "name": "지맥의 심장",
+      "image": "img/regions/str-10.webp",
+      "size": [
+        879,
+        169
+      ],
+      "atlasPanel": 10
+    },
+    {
+      "dungeon": "agi",
+      "tier": 1,
+      "name": "솔바람 오솔길",
+      "image": "img/regions/agi-01.webp",
+      "size": [
+        879,
+        169
+      ],
+      "atlasPanel": 1
+    },
+    {
+      "dungeon": "agi",
+      "tier": 2,
+      "name": "갈대 비탈",
+      "image": "img/regions/agi-02.webp",
+      "size": [
+        879,
+        169
+      ],
+      "atlasPanel": 2
+    },
+    {
+      "dungeon": "agi",
+      "tier": 3,
+      "name": "까치 지붕길",
+      "image": "img/regions/agi-03.webp",
+      "size": [
+        879,
+        170
+      ],
+      "atlasPanel": 3
+    },
+    {
+      "dungeon": "agi",
+      "tier": 4,
+      "name": "모래 소용길",
+      "image": "img/regions/agi-04.webp",
+      "size": [
+        879,
+        170
+      ],
+      "atlasPanel": 4
+    },
+    {
+      "dungeon": "agi",
+      "tier": 5,
+      "name": "새벽 질풍교",
+      "image": "img/regions/agi-05.webp",
+      "size": [
+        879,
+        169
+      ],
+      "atlasPanel": 5
+    },
+    {
+      "dungeon": "agi",
+      "tier": 6,
+      "name": "연무 부두",
+      "image": "img/regions/agi-06.webp",
+      "size": [
+        879,
+        169
+      ],
+      "atlasPanel": 6
+    },
+    {
+      "dungeon": "agi",
+      "tier": 7,
+      "name": "달꽃 돌계단",
+      "image": "img/regions/agi-07.webp",
+      "size": [
+        879,
+        170
+      ],
+      "atlasPanel": 7
+    },
+    {
+      "dungeon": "agi",
+      "tier": 8,
+      "name": "소용돌이 수림",
+      "image": "img/regions/agi-08.webp",
+      "size": [
+        879,
+        170
+      ],
+      "atlasPanel": 8
+    },
+    {
+      "dungeon": "agi",
+      "tier": 9,
+      "name": "구름 정거장",
+      "image": "img/regions/agi-09.webp",
+      "size": [
+        879,
+        169
+      ],
+      "atlasPanel": 9
+    },
+    {
+      "dungeon": "agi",
+      "tier": 10,
+      "name": "별똥 사냥터",
+      "image": "img/regions/agi-10.webp",
+      "size": [
+        879,
+        169
+      ],
+      "atlasPanel": 10
+    },
+    {
+      "dungeon": "int",
+      "tier": 1,
+      "name": "초승달 서고",
+      "image": "img/regions/int-01.webp",
+      "size": [
+        879,
+        169
+      ],
+      "atlasPanel": 1
+    },
+    {
+      "dungeon": "int",
+      "tier": 2,
+      "name": "푸른 인장실",
+      "image": "img/regions/int-02.webp",
+      "size": [
+        879,
+        169
+      ],
+      "atlasPanel": 2
+    },
+    {
+      "dungeon": "int",
+      "tier": 3,
+      "name": "유리 관측실",
+      "image": "img/regions/int-03.webp",
+      "size": [
+        879,
+        170
+      ],
+      "atlasPanel": 3
+    },
+    {
+      "dungeon": "int",
+      "tier": 4,
+      "name": "허수의 회랑",
+      "image": "img/regions/int-04.webp",
+      "size": [
+        879,
+        170
+      ],
+      "atlasPanel": 4
+    },
+    {
+      "dungeon": "int",
+      "tier": 5,
+      "name": "뇌우 공방",
+      "image": "img/regions/int-05.webp",
+      "size": [
+        879,
+        169
+      ],
+      "atlasPanel": 5
+    },
+    {
+      "dungeon": "int",
+      "tier": 6,
+      "name": "뿌리 연산림",
+      "image": "img/regions/int-06.webp",
+      "size": [
+        879,
+        169
+      ],
+      "atlasPanel": 6
+    },
+    {
+      "dungeon": "int",
+      "tier": 7,
+      "name": "빙경 도서탑",
+      "image": "img/regions/int-07.webp",
+      "size": [
+        879,
+        170
+      ],
+      "atlasPanel": 7
+    },
+    {
+      "dungeon": "int",
+      "tier": 8,
+      "name": "공허 문장소",
+      "image": "img/regions/int-08.webp",
+      "size": [
+        879,
+        170
+      ],
+      "atlasPanel": 8
+    },
+    {
+      "dungeon": "int",
+      "tier": 9,
+      "name": "성좌 연금당",
+      "image": "img/regions/int-09.webp",
+      "size": [
+        879,
+        169
+      ],
+      "atlasPanel": 9
+    },
+    {
+      "dungeon": "int",
+      "tier": 10,
+      "name": "시간의 심문실",
+      "image": "img/regions/int-10.webp",
+      "size": [
+        879,
+        169
+      ],
+      "atlasPanel": 10
+    },
+    {
+      "dungeon": "vit",
+      "tier": 1,
+      "name": "이슬 온실",
+      "image": "img/regions/vit-01.webp",
+      "size": [
+        879,
+        169
+      ],
+      "atlasPanel": 1
+    },
+    {
+      "dungeon": "vit",
+      "tier": 2,
+      "name": "진주 샘길",
+      "image": "img/regions/vit-02.webp",
+      "size": [
+        879,
+        169
+      ],
+      "atlasPanel": 2
+    },
+    {
+      "dungeon": "vit",
+      "tier": 3,
+      "name": "자작 수피림",
+      "image": "img/regions/vit-03.webp",
+      "size": [
+        879,
+        170
+      ],
+      "atlasPanel": 3
+    },
+    {
+      "dungeon": "vit",
+      "tier": 4,
+      "name": "붉은 산호원",
+      "image": "img/regions/vit-04.webp",
+      "size": [
+        879,
+        170
+      ],
+      "atlasPanel": 4
+    },
+    {
+      "dungeon": "vit",
+      "tier": 5,
+      "name": "녹맥 치료당",
+      "image": "img/regions/vit-05.webp",
+      "size": [
+        879,
+        169
+      ],
+      "atlasPanel": 5
+    },
+    {
+      "dungeon": "vit",
+      "tier": 6,
+      "name": "진흙 용출지",
+      "image": "img/regions/vit-06.webp",
+      "size": [
+        879,
+        169
+      ],
+      "atlasPanel": 6
+    },
+    {
+      "dungeon": "vit",
+      "tier": 7,
+      "name": "천근 방벽",
+      "image": "img/regions/vit-07.webp",
+      "size": [
+        879,
+        170
+      ],
+      "atlasPanel": 7
+    },
+    {
+      "dungeon": "vit",
+      "tier": 8,
+      "name": "심해 기포굴",
+      "image": "img/regions/vit-08.webp",
+      "size": [
+        879,
+        170
+      ],
+      "atlasPanel": 8
+    },
+    {
+      "dungeon": "vit",
+      "tier": 9,
+      "name": "푸른 재생림",
+      "image": "img/regions/vit-09.webp",
+      "size": [
+        879,
+        169
+      ],
+      "atlasPanel": 9
+    },
+    {
+      "dungeon": "vit",
+      "tier": 10,
+      "name": "장수의 심층",
+      "image": "img/regions/vit-10.webp",
+      "size": [
+        879,
+        169
+      ],
+      "atlasPanel": 10
+    }
+  ],
+  "generationPrompts": {
+    "gear": "Create one landscape 2D fantasy RPG BATTLE BACKGROUND ATLAS (baked scene art, no actors). EXACTLY 10 independent edge-to-edge PANORAMIC illustrations in a uniform rectangular 2-column by 5-row grid, each occupying precisely half width and one fifth height. No border, no gutter, no text, no logos, no UI, no creatures or figures. Row-major reading order. Hard straight boundaries, do not let anything flow between tiles. Every panel is its own wide side-view battle stage, mid-distance vista with recognizable landmark shapes in its upper 65%, uninterrupted quiet and relatively flat standing surface in its lower 25%, soft dark edges and enough middle contrast for superimposed character sprites. Consistent painterly 2D fantasy RPG scenery, layered depth, atmospheric lighting, clear readable silhouettes, medium-dark values, distinct compositions. Exact panel contents in row-major order: mossy forest clearing with ancient trees; goblin camp with crude hide tents and embers; skeleton tomb with stone sarcophagi; spider cave with pale webs on the edges; orc fortress with black timber battlements; lizardfolk swamp with reeds and murky pools; troll cavern with rugged stone and mineral seams; shadow forest with tangled silhouettes and violet fog; forgotten maze with weathered stone corridors; dragon nest inside volcanic cliffs with distant lava",
+    "str": "Create one landscape 2D fantasy RPG BATTLE BACKGROUND ATLAS (baked scene art, no actors). EXACTLY 10 independent edge-to-edge PANORAMIC illustrations in a uniform rectangular 2-column by 5-row grid, each occupying precisely half width and one fifth height. No border, no gutter, no text, no logos, no UI, no creatures or figures. Row-major reading order. Hard straight boundaries, do not let anything flow between tiles. Every panel is its own wide side-view battle stage, mid-distance vista with recognizable landmark shapes in its upper 65%, uninterrupted quiet and relatively flat standing surface in its lower 25%, soft dark edges and enough middle contrast for superimposed character sprites. Consistent painterly 2D fantasy RPG scenery, layered depth, atmospheric lighting, clear readable silhouettes, medium-dark values, distinct compositions. Exact panel contents in row-major order: wedge quarry with stepped cut stone; timber sawmill with log piles and a wooden shed; soot-black smithy with warm forge hearth; chain wharf with anchor chains and dock pilings; brass colosseum with bronze arches; ruined bell tower with a cracked giant bell; basalt cliff with hexagonal columns; blue-steel foundry with blue furnace glow; bone hill battlefield with old bones and broken spears; heart of the earth vein with red magma seams",
+    "agi": "Create one landscape 2D fantasy RPG BATTLE BACKGROUND ATLAS (baked scene art, no actors). EXACTLY 10 independent edge-to-edge PANORAMIC illustrations in a uniform rectangular 2-column by 5-row grid, each occupying precisely half width and one fifth height. No border, no gutter, no text, no logos, no UI, no creatures or figures. Row-major reading order. Hard straight boundaries, do not let anything flow between tiles. Every panel is its own wide side-view battle stage, mid-distance vista with recognizable landmark shapes in its upper 65%, uninterrupted quiet and relatively flat standing surface in its lower 25%, soft dark edges and enough middle contrast for superimposed character sprites. Consistent painterly 2D fantasy RPG scenery, layered depth, atmospheric lighting, clear readable silhouettes, medium-dark values, distinct compositions. Exact panel contents in row-major order: pine breeze trail with pines and wind-tossed grass; reed slope with waving gold reeds; magpie rooftop path over tiled roofs; sandy vortex trail among dunes; dawn wind bridge over misty chasm; fogbound wharf with faded sails; moonflower stone stairs in a garden; swirling woodland with curling wind and trees; cloud station with floating platforms and cloud sea; meteor hunting ground with a meteor shower beyond a grassy ridge",
+    "int": "Create one landscape 2D fantasy RPG BATTLE BACKGROUND ATLAS (baked scene art, no actors). EXACTLY 10 independent edge-to-edge PANORAMIC illustrations in a uniform rectangular 2-column by 5-row grid, each occupying precisely half width and one fifth height. No border, no gutter, no text, no logos, no UI, no creatures or figures. Row-major reading order. Hard straight boundaries, do not let anything flow between tiles. Every panel is its own wide side-view battle stage, mid-distance vista with recognizable landmark shapes in its upper 65%, uninterrupted quiet and relatively flat standing surface in its lower 25%, soft dark edges and enough middle contrast for superimposed character sprites. Consistent painterly 2D fantasy RPG scenery, layered depth, atmospheric lighting, clear readable silhouettes, medium-dark values, distinct compositions. Exact panel contents in row-major order: crescent library with shelves and lunar windows; blue seal chamber with cyan sigils; glass observatory with telescope and prisms; imaginary-number hall with impossible arches and violet geometry; thunder workshop with coils and distant lightning; root computation forest with glowing branching symbols; ice-mirror library tower with frozen shelves; void scriptorium with broken arches and suspended glyphs; constellation alchemy hall with brass instruments and star trails; time interrogation chamber with suspended hourglasses and clock gears",
+    "vit": "Create one landscape 2D fantasy RPG BATTLE BACKGROUND ATLAS (baked scene art, no actors). EXACTLY 10 independent edge-to-edge PANORAMIC illustrations in a uniform rectangular 2-column by 5-row grid, each occupying precisely half width and one fifth height. No border, no gutter, no text, no logos, no UI, no creatures or figures. Row-major reading order. Hard straight boundaries, do not let anything flow between tiles. Every panel is its own wide side-view battle stage, mid-distance vista with recognizable landmark shapes in its upper 65%, uninterrupted quiet and relatively flat standing surface in its lower 25%, soft dark edges and enough middle contrast for superimposed character sprites. Consistent painterly 2D fantasy RPG scenery, layered depth, atmospheric lighting, clear readable silhouettes, medium-dark values, distinct compositions. Exact panel contents in row-major order: dew greenhouse with glass roof and ferns; pearl spring path with glowing mineral pools; birch bark woodland with white trunks; crimson coral garden with scarlet coral; green-vein healing hall with medicinal vines; mud spring with bubbling clay pools; massive leaden bulwark with layered stone walls; deep-sea bubble grotto with teal bubbles; blue regeneration forest with luminous sap and fresh shoots; longevity depths with enormous ancient roots and golden growth rings"
+  }
+}
